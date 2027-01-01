@@ -1,0 +1,19 @@
+# Exclude hardware / PCB folder (code-only repo)
+hardware_kicad/
+
+# Backup & unused legacy files
+*.bak
+/*.txt
+mochi_xero_frames.h
+
+# Arduino build artifacts
+build/
+*.bin
+*.elf
+*.map
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
